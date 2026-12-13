@@ -1,0 +1,17 @@
+season,division,team,official_rank,official_played,calculated_played,played_difference,official_points,calculated_points,points_difference,intra_divisional_points,cross_divisional_points,official_goals_for,calculated_goals_for,goals_for_difference,official_goals_against,calculated_goals_against,goals_against_difference,official_goal_difference,calculated_goal_difference,official_arithmetic_goal_difference,official_gd_discrepancy,reconciliation_status
+2026,Red River,North Texas,1,7,8,1,17,20,3,17,3,28,40,12,3,5,2,22,35,25,-3,Review Required
+2026,Red River,Arkansas,2,7,8,1,16,19,3,16,3,18,21,3,5,5,0,13,16,13,0,Review Required
+2026,Red River,Oklahoma,3,7,8,1,13,16,3,13,3,13,20,7,10,12,2,3,8,3,0,Review Required
+2026,Red River,Southern Methodist,4,7,8,1,9,12,3,9,3,12,14,2,13,13,0,-1,1,-1,0,Review Required
+2026,Red River,Texas Tech,5,7,8,1,8,11,3,8,3,11,15,4,16,19,3,-5,-4,-5,0,Review Required
+2026,Red River,Texas-Dallas,6,7,8,1,6,9,3,6,3,9,12,3,17,19,2,-7,-7,-8,1,Review Required
+2026,Red River,Texas Christian,7,7,8,1,5,8,3,5,3,5,12,7,18,18,0,-13,-6,-13,0,Review Required
+2026,Red River,Tulsa,8,7,8,1,4,7,3,4,3,5,8,3,19,21,2,-12,-13,-14,2,Review Required
+2026,Red River II,Baylor,1,6,7,1,18,18,0,18,0,21,21,0,4,7,3,16,14,17,-1,Review Required
+2026,Red River II,Abilene Christian,2,6,7,1,13,13,0,13,0,15,18,3,4,8,4,11,10,11,0,Review Required
+2026,Red River II,Tarleton State,3,7,8,1,12,12,0,12,0,15,15,0,13,15,2,2,0,2,0,Review Required
+2026,Red River II,Texas Tech-B,4,7,8,1,9,9,0,9,0,16,18,2,13,25,12,3,-7,3,0,Review Required
+2026,Red River II,Texas-Arlington,5,7,8,1,9,9,0,9,0,9,11,2,8,11,3,1,0,1,0,Review Required
+2026,Red River II,Oklahoma State,6,7,8,1,9,9,0,9,0,13,15,2,22,29,7,-8,-14,-9,1,Review Required
+2026,Red River II,North Texas-B,7,7,8,1,5,5,0,5,0,10,10,0,18,25,7,-8,-15,-8,0,Review Required
+2026,Red River II,Central Oklahoma,8,7,8,1,2,2,0,2,0,3,5,2,20,23,3,-17,-18,-17,0,Review Required

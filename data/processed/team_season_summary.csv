@@ -1,0 +1,17 @@
+season,team,team_division,played,wins,draws,losses,goals_for,goals_against,goal_difference,points,win_percentage,points_per_game,goals_per_game,goals_conceded_per_game,clean_sheets,failed_to_score,home_points,away_points,intra_divisional_points,cross_divisional_points
+2026,North Texas,Red River,8,6,2,0,40,5,35,20,75.0,2.5,5.0,0.63,5,0,10,10,17,3
+2026,Arkansas,Red River,8,6,1,1,21,5,16,19,75.0,2.38,2.63,0.63,4,2,12,7,16,3
+2026,Oklahoma,Red River,8,5,1,2,20,12,8,16,62.5,2.0,2.5,1.5,1,1,9,7,13,3
+2026,Southern Methodist,Red River,8,3,3,2,14,13,1,12,37.5,1.5,1.75,1.63,3,2,6,6,9,3
+2026,Texas Tech,Red River,8,3,2,3,15,19,-4,11,37.5,1.38,1.88,2.38,3,3,7,4,8,3
+2026,Texas-Dallas,Red River,8,3,0,5,12,19,-7,9,37.5,1.13,1.5,2.38,2,2,6,3,6,3
+2026,Texas Christian,Red River,8,2,2,4,12,18,-6,8,25.0,1.0,1.5,2.25,2,4,6,2,5,3
+2026,Tulsa,Red River,8,2,1,5,8,21,-13,7,25.0,0.88,1.0,2.63,2,5,7,0,4,3
+2026,Baylor,Red River II,7,6,0,1,21,7,14,18,85.71,2.57,3.0,1.0,4,1,12,6,18,0
+2026,Abilene Christian,Red River II,7,4,1,2,18,8,10,13,57.14,1.86,2.57,1.14,4,0,4,9,13,0
+2026,Tarleton State,Red River II,8,4,0,4,15,15,0,12,50.0,1.5,1.88,1.88,1,1,9,3,12,0
+2026,Texas-Arlington,Red River II,8,3,0,5,11,11,0,9,37.5,1.13,1.38,1.38,2,2,3,6,9,0
+2026,Texas Tech-B,Red River II,8,2,3,3,18,25,-7,9,25.0,1.13,2.25,3.13,1,2,7,2,9,0
+2026,Oklahoma State,Red River II,8,3,0,5,15,29,-14,9,37.5,1.13,1.88,3.63,1,1,6,3,9,0
+2026,North Texas-B,Red River II,8,1,2,5,10,25,-15,5,12.5,0.63,1.25,3.13,0,4,3,2,5,0
+2026,Central Oklahoma,Red River II,8,0,2,6,5,23,-18,2,0.0,0.25,0.63,2.88,1,6,2,0,2,0

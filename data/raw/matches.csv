@@ -1,0 +1,65 @@
+match_id,date,time,timezone,season,home_team,away_team,home_goals,away_goals,division,status,venue
+M001,2026-09-06,15:00,CDT,2026,Oklahoma,Southern Methodist,0,1,Red River,Final,Stinson Ground
+M002,2026-09-06,16:00,CDT,2026,Tulsa,Arkansas,0,0,Red River,Final,Sports Complex
+M003,2026-09-12,15:00,CDT,2026,Texas-Dallas,Tulsa,3,0,Red River,Final,Field 1
+M004,2026-09-12,16:00,CDT,2026,Arkansas,Oklahoma,3,1,Red River,Final,UREC North Field 1
+M005,2026-09-13,12:00,CDT,2026,Southern Methodist,North Texas,2,2,Red River,Final,Crum Lacrosse & Sports Field
+M006,2026-09-13,13:00,CDT,2026,Texas Tech,Texas Christian,0,0,Red River,Final,West Rec Turf 1
+M007,2026-09-19,13:00,CDT,2026,Texas Tech,Texas-Dallas,2,0,Red River,Final,West Rec Turf 1
+M008,2026-09-19,18:00,CDT,2026,North Texas,Arkansas,2,0,Red River,Final,Mean Green Soccer Stadium
+M009,2026-09-20,14:00,CDT,2026,Southern Methodist,Texas Christian,2,2,Red River,Final,Crum Lacrosse & Sports Field
+M010,2026-09-20,15:00,CDT,2026,Oklahoma,Tulsa,3,2,Red River,Final,Stinson Ground
+M011,2026-09-26,14:00,CDT,2026,Texas Christian,Texas-Dallas,2,1,Red River,Final,Justin Fields
+M012,2026-09-26,15:00,CDT,2026,Oklahoma,Texas Tech,4,2,Red River,Final,Stinson Ground
+M013,2026-09-26,16:00,CDT,2026,Tulsa,North Texas,0,7,Red River,Final,Sports Complex
+M014,2026-09-27,16:00,CDT,2026,Arkansas,Southern Methodist,2,0,Red River,Final,UREC North Field 1
+M015,2026-10-03,13:00,CDT,2026,Texas Tech,North Texas,0,5,Red River,Final,West Rec Turf 1
+M016,2026-10-03,15:00,CDT,2026,Oklahoma,Texas-Dallas,2,1,Red River,Final,Stinson Ground
+M017,2026-10-04,15:00,CDT,2026,Southern Methodist,Tulsa,3,0,Red River,Final,Crum Lacrosse & Sports Field
+M018,2026-10-10,13:00,CDT,2026,Texas Tech,Tulsa,3,0,Red River,Final,West Rec Turf 1
+M019,2026-10-10,15:00,CDT,2026,Texas-Dallas,North Texas,0,6,Red River,Final,Field 1
+M020,2026-10-11,10:00,CDT,2026,Arkansas,Baylor,3,0,Red River,Final,UREC North Field 1
+M021,2026-10-16,19:00,CDT,2026,North Texas,Texas Christian,5,0,Red River,Final,Mean Green Soccer Stadium
+M022,2026-10-18,09:00,CDT,2026,Arkansas,Texas Tech,3,0,Red River,Final,UREC North Field 1
+M023,2026-10-18,13:00,CDT,2026,Texas Christian,Oklahoma,0,2,Red River,Final,Justin Fields
+M024,2026-10-18,15:00,CDT,2026,Texas-Dallas,Southern Methodist,3,0,Red River,Final,Field 1
+M025,2026-10-23,16:15,CDT,2026,Texas Christian,Arkansas,1,5,Red River,Final,Justin Fields
+M026,2026-10-24,15:00,CDT,2026,North Texas,Oklahoma,1,1,Red River,Final,Mean Green Soccer Stadium
+M027,2026-10-24,15:00,CDT,2026,Texas-Dallas,Arkansas,1,5,Red River,Final,Field 1
+M028,2026-10-25,11:00,CDT,2026,Southern Methodist,Texas Tech,4,4,Red River,Final,Crum Lacrosse & Sports Field
+M029,2026-10-25,14:00,CDT,2026,Tulsa,Texas Christian,3,0,Red River,Final,Sports Complex
+M030,2026-11-07,12:00,CST,2026,Abilene Christian,Texas Tech,3,4,Red River II,Final,Elmer Gray Stadium
+M031,2026-11-07,14:00,CST,2026,Texas Christian,North Texas-B,7,0,Red River,Final,Justin Fields
+M032,2026-11-07,15:00,CST,2026,North Texas,Texas Tech-B,12,2,Red River,Final,Field 1 - G. Roland Vela Soccer Complex
+M033,2026-11-07,15:00,CST,2026,Texas-Arlington,Texas-Dallas,2,3,Red River II,Final,Rec Field 1
+M034,2026-11-07,19:00,CST,2026,Oklahoma State,Oklahoma,2,7,Red River II,Final,Willis Field 1
+M035,2026-11-08,15:00,CST,2026,Tarleton State,Southern Methodist,0,2,Red River II,Final,Soccer Complex
+M036,2026-11-08,16:00,CST,2026,Tulsa,Central Oklahoma,3,2,Red River,Final,Sports Complex
+M037,2026-09-12,3:00 PM,CDT,2026,Texas Tech-B,North Texas-B,3,3,Red River II,Final,West Rec Turf 1 · Texas Tech University
+M038,2026-09-12,5:00 PM,CDT,2026,Tarleton State,Texas-Arlington,2,1,Red River II,Final,Soccer Complex · Tarleton State University
+M039,2026-09-13,5:00 PM,CDT,2026,Baylor,Tarleton State,4,2,Red River II,Final,BSB Field 1 · Baylor University
+M040,2026-09-13,7:00 PM,CDT,2026,Central Oklahoma,Oklahoma State,0,3,Red River II,Final,Field 1 · Score OKC
+M041,2026-09-19,3:00 PM,CDT,2026,Texas Tech-B,Texas-Arlington,2,3,Red River II,Final,West Rec Turf 1 · Texas Tech University
+M042,2026-09-20,12:00 PM,CDT,2026,Oklahoma State,Abilene Christian,0,3,Red River II,Final,Willis Field 1 · Oklahoma State University
+M043,2026-09-20,5:00 PM,CDT,2026,Baylor,North Texas-B,2,0,Red River II,Final,BSB Field 1 · Baylor University
+M044,2026-09-26,3:00 PM,CDT,2026,Texas-Arlington,Abilene Christian,0,1,Red River II,Final,Rec Field 1 · The University of Texas at Arlington
+M045,2026-09-27,1:00 PM,CDT,2026,Baylor,Oklahoma State,8,2,Red River II,Final,BSB Field 1 · Baylor University
+M046,2026-09-27,2:00 PM,CDT,2026,Central Oklahoma,Texas Tech-B,0,0,Red River II,Final,Field 1 · Synergy Sports Adventures
+M047,2026-09-27,5:00 PM,CDT,2026,North Texas-B,Tarleton State,1,2,Red River II,Final,Eagle Point Intramural Field · University of North Texas
+M048,2026-10-03,2:00 PM,CDT,2026,Abilene Christian,Central Oklahoma,4,0,Red River II,Final,Turf Field 8 · Dodge Jones Youth Sports Center
+M049,2026-10-03,3:00 PM,CDT,2026,Texas Tech-B,Oklahoma State,6,2,Red River II,Final,West Rec Turf 1 · Texas Tech University
+M050,2026-10-04,3:00 PM,CDT,2026,Tarleton State,Central Oklahoma,4,0,Red River II,Final,Soccer Complex · Tarleton State University
+M051,2026-10-10,1:00 PM,CDT,2026,Abilene Christian,Texas Tech-B,1,1,Red River II,Final,Field 1 · Dodge Jones Youth Sports Center
+M052,2026-10-11,11:00 AM,CDT,2026,North Texas-B,Texas-Arlington,0,1,Red River II,Final,Eagle Point Intramural Field · University of North Texas
+M053,2026-10-11,3:00 PM,CDT,2026,Oklahoma State,Tarleton State,2,1,Red River II,Final,Willis Field 1 · Oklahoma State University
+M054,2026-10-17,3:00 PM,CDT,2026,North Texas-B,Oklahoma State,3,2,Red River II,Final,Eagle Point Intramural Field · University of North Texas
+M055,2026-10-18,1:00 PM,CDT,2026,Baylor,Texas Tech-B,3,0,Red River II,Final,BSB Field 1 · Baylor University
+M056,2026-10-18,3:00 PM,CDT,2026,Texas-Arlington,Central Oklahoma,3,0,Red River II,Final,Rec Field 1 · The University of Texas at Arlington
+M057,2026-10-18,6:00 PM,CDT,2026,Tarleton State,Abilene Christian,3,1,Red River II,Final,Soccer Complex · Tarleton State University
+M058,2026-10-24,6:00 PM,CDT,2026,Abilene Christian,Baylor,,,Red River II,Postponed,Field 1 · Dodge Jones Youth Sports Center
+M059,2026-10-25,10:00 AM,CDT,2026,Central Oklahoma,North Texas-B,3,3,Red River II,Final,Field 1 · Synergy Sports Adventures
+M060,2026-10-25,1:00 PM,CDT,2026,Texas Tech-B,Tarleton State,4,1,Red River II,Final,West Rec Turf 1 · Texas Tech University
+M061,2026-10-25,3:00 PM,CDT,2026,Oklahoma State,Texas-Arlington,2,1,Red River II,Final,Willis Field 1 · Oklahoma State University
+M062,2026-11-08,3:00 PM,CST,2026,Texas-Arlington,Baylor,0,1,Red River II,Final,Rec Field 1 · The University of Texas at Arlington
+M063,2026-11-14,2:00 PM,CST,2026,Central Oklahoma,Baylor,0,3,Red River II,Final,Field 1 · Synergy Sports Adventures
+M064,2026-11-22,1:00 PM,CST,2026,North Texas-B,Abilene Christian,0,5,Red River II,Final,Eagle Point Intramural Field · University of North Texas

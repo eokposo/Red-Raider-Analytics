@@ -1,0 +1,55 @@
+season,division,player_name,team,games_played,goals,assists,goal_contributions,goals_per_game,assists_per_game,contributions_per_game
+2026,Red River,Sebastian Coronado,North Texas,7,8,0,8,1.14,0.0,1.14
+2026,Red River,Braden Cope,Oklahoma,7,4,0,4,0.57,0.0,0.57
+2026,Red River,Hayden Crotts,Arkansas,4,4,0,4,1.0,0.0,1.0
+2026,Red River,Ian Matta Germosen,North Texas,7,4,0,4,0.57,0.0,0.57
+2026,Red River,Evan Ruiz,Southern Methodist,5,3,0,3,0.6,0.0,0.6
+2026,Red River,Frank Martinez,North Texas,7,3,1,4,0.43,0.14,0.57
+2026,Red River,Jack Dalby,Arkansas,5,3,0,3,0.6,0.0,0.6
+2026,Red River,Jaxon Hutton,Oklahoma,6,3,1,4,0.5,0.17,0.67
+2026,Red River,Aiden Erol,Texas-Dallas,5,2,0,2,0.4,0.0,0.4
+2026,Red River,Alexander Tabbah,Oklahoma,6,2,2,4,0.33,0.33,0.67
+2026,Red River,BAHAA Merheb,North Texas,7,2,0,2,0.29,0.0,0.29
+2026,Red River,Carter Godinez,Southern Methodist,5,2,0,2,0.4,0.0,0.4
+2026,Red River,chidubem osuji,North Texas,5,2,0,2,0.4,0.0,0.4
+2026,Red River,Dale Hudspeth,Texas Tech,5,2,0,2,0.4,0.0,0.4
+2026,Red River,Dylan Watson,Arkansas,5,2,0,2,0.4,0.0,0.4
+2026,Red River,Ewomazino Okposo,Texas Tech,5,2,4,6,0.4,0.8,1.2
+2026,Red River,Cole Graves,Oklahoma,7,1,3,4,0.14,0.43,0.57
+2026,Red River,Bryce Shockley,Oklahoma,7,1,2,3,0.14,0.29,0.43
+2026,Red River,Carlos Urbieta Magana,Texas Tech,1,0,2,2,0.0,2.0,2.0
+2026,Red River,Bradley Flick,Texas Tech,1,0,1,1,0.0,1.0,1.0
+2026,Red River,Carter Geist,Oklahoma,6,0,1,1,0.0,0.17,0.17
+2026,Red River,Diego Amaya Zavala,Texas Tech,1,0,1,1,0.0,1.0,1.0
+2026,Red River,Enrique Marcos,Texas Tech,5,0,1,1,0.0,0.2,0.2
+2026,Red River,Fenix Andrade,North Texas,7,1,1,2,0.14,0.14,0.29
+2026,Red River,Garrett DeLorme,Southern Methodist,4,2,1,3,0.5,0.25,0.75
+2026,Red River,Ian Morgan,Oklahoma,6,0,1,1,0.0,0.17,0.17
+2026,Red River,Jaxson White,Texas Tech,5,2,1,3,0.4,0.2,0.6
+2026,Red River II,Adam Froehlich,Oklahoma State,7,4,0,4,0.57,0.0,0.57
+2026,Red River II,Ben Wardle,Texas Tech-B,5,4,3,7,0.8,0.6,1.4
+2026,Red River II,Fuhad Eyesan,North Texas-B,6,4,0,4,0.67,0.0,0.67
+2026,Red River II,Matthew Christie,Texas-Arlington,6,4,1,5,0.67,0.17,0.83
+2026,Red River II,Cruise Hildebrand,Baylor,3,3,0,3,1.0,0.0,1.0
+2026,Red River II,Dimitry Osmanchuk,Texas Tech-B,5,3,0,3,0.6,0.0,0.6
+2026,Red River II,Dominik Pfeifer,Tarleton State,6,3,0,3,0.5,0.0,0.5
+2026,Red River II,Jesus Olmedo,Texas-Arlington,6,3,3,6,0.5,0.5,1.0
+2026,Red River II,mateo ocaranza,Texas Tech-B,1,3,1,4,3.0,1.0,4.0
+2026,Red River II,Milo Anderson,Abilene Christian,5,3,1,4,0.6,0.2,0.8
+2026,Red River II,Yahir Romero,Tarleton State,6,3,0,3,0.5,0.0,0.5
+2026,Red River II,Caleb Goodwill,Tarleton State,6,2,0,2,0.33,0.0,0.33
+2026,Red River II,Christian Solomon,Texas Tech-B,4,2,0,2,0.5,0.0,0.5
+2026,Red River II,Greysen Golgert,Baylor,3,2,0,2,0.67,0.0,0.67
+2026,Red River II,Jacob Aguilar,Texas Tech-B,5,2,0,2,0.4,0.0,0.4
+2026,Red River II,Juan José Perez,Texas Tech-B,5,0,2,2,0.0,0.4,0.4
+2026,Red River II,Luis Daniel De los Llanos,Texas Tech-B,5,1,2,3,0.2,0.4,0.6
+2026,Red River II,Sebastian Rivillas,Texas Tech-B,5,0,2,2,0.0,0.4,0.4
+2026,Red River II,Simon Trevino,Abilene Christian,5,0,2,2,0.0,0.4,0.4
+2026,Red River II,Angel Bonilla,Texas-Arlington,5,0,1,1,0.0,0.2,0.2
+2026,Red River II,Caleb Cave,Abilene Christian,1,0,1,1,0.0,1.0,1.0
+2026,Red River II,Carter Holmes,Abilene Christian,5,1,1,2,0.2,0.2,0.4
+2026,Red River II,Evan Kramer,Abilene Christian,5,1,1,2,0.2,0.2,0.4
+2026,Red River II,Filipe Nunes Correia,Abilene Christian,5,1,1,2,0.2,0.2,0.4
+2026,Red River II,Gabriel Glodz,Texas Tech-B,1,0,1,1,0.0,1.0,1.0
+2026,Red River II,Govern Gisemba,Texas-Arlington,6,0,1,1,0.0,0.17,0.17
+2026,Red River II,Lance Montgomery,Central Oklahoma,1,0,1,1,0.0,1.0,1.0

@@ -1,0 +1,127 @@
+match_id,date,season,team,team_division,opponent,opponent_division,venue_type,goals_for,goals_against,goal_difference,result,points,match_type,fixture_division
+M001,2026-09-06,2026,Oklahoma,Red River,Southern Methodist,Red River,Home,0,1,-1,Loss,0,Intra-Divisional,Red River
+M001,2026-09-06,2026,Southern Methodist,Red River,Oklahoma,Red River,Away,1,0,1,Win,3,Intra-Divisional,Red River
+M002,2026-09-06,2026,Arkansas,Red River,Tulsa,Red River,Away,0,0,0,Draw,1,Intra-Divisional,Red River
+M002,2026-09-06,2026,Tulsa,Red River,Arkansas,Red River,Home,0,0,0,Draw,1,Intra-Divisional,Red River
+M003,2026-09-12,2026,Texas-Dallas,Red River,Tulsa,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M003,2026-09-12,2026,Tulsa,Red River,Texas-Dallas,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M004,2026-09-12,2026,Arkansas,Red River,Oklahoma,Red River,Home,3,1,2,Win,3,Intra-Divisional,Red River
+M004,2026-09-12,2026,Oklahoma,Red River,Arkansas,Red River,Away,1,3,-2,Loss,0,Intra-Divisional,Red River
+M037,2026-09-12,2026,North Texas-B,Red River II,Texas Tech-B,Red River II,Away,3,3,0,Draw,1,Intra-Divisional,Red River II
+M037,2026-09-12,2026,Texas Tech-B,Red River II,North Texas-B,Red River II,Home,3,3,0,Draw,1,Intra-Divisional,Red River II
+M038,2026-09-12,2026,Tarleton State,Red River II,Texas-Arlington,Red River II,Home,2,1,1,Win,3,Intra-Divisional,Red River II
+M038,2026-09-12,2026,Texas-Arlington,Red River II,Tarleton State,Red River II,Away,1,2,-1,Loss,0,Intra-Divisional,Red River II
+M005,2026-09-13,2026,North Texas,Red River,Southern Methodist,Red River,Away,2,2,0,Draw,1,Intra-Divisional,Red River
+M005,2026-09-13,2026,Southern Methodist,Red River,North Texas,Red River,Home,2,2,0,Draw,1,Intra-Divisional,Red River
+M006,2026-09-13,2026,Texas Christian,Red River,Texas Tech,Red River,Away,0,0,0,Draw,1,Intra-Divisional,Red River
+M006,2026-09-13,2026,Texas Tech,Red River,Texas Christian,Red River,Home,0,0,0,Draw,1,Intra-Divisional,Red River
+M039,2026-09-13,2026,Baylor,Red River II,Tarleton State,Red River II,Home,4,2,2,Win,3,Intra-Divisional,Red River II
+M039,2026-09-13,2026,Tarleton State,Red River II,Baylor,Red River II,Away,2,4,-2,Loss,0,Intra-Divisional,Red River II
+M040,2026-09-13,2026,Central Oklahoma,Red River II,Oklahoma State,Red River II,Home,0,3,-3,Loss,0,Intra-Divisional,Red River II
+M040,2026-09-13,2026,Oklahoma State,Red River II,Central Oklahoma,Red River II,Away,3,0,3,Win,3,Intra-Divisional,Red River II
+M007,2026-09-19,2026,Texas Tech,Red River,Texas-Dallas,Red River,Home,2,0,2,Win,3,Intra-Divisional,Red River
+M007,2026-09-19,2026,Texas-Dallas,Red River,Texas Tech,Red River,Away,0,2,-2,Loss,0,Intra-Divisional,Red River
+M008,2026-09-19,2026,Arkansas,Red River,North Texas,Red River,Away,0,2,-2,Loss,0,Intra-Divisional,Red River
+M008,2026-09-19,2026,North Texas,Red River,Arkansas,Red River,Home,2,0,2,Win,3,Intra-Divisional,Red River
+M041,2026-09-19,2026,Texas Tech-B,Red River II,Texas-Arlington,Red River II,Home,2,3,-1,Loss,0,Intra-Divisional,Red River II
+M041,2026-09-19,2026,Texas-Arlington,Red River II,Texas Tech-B,Red River II,Away,3,2,1,Win,3,Intra-Divisional,Red River II
+M009,2026-09-20,2026,Southern Methodist,Red River,Texas Christian,Red River,Home,2,2,0,Draw,1,Intra-Divisional,Red River
+M009,2026-09-20,2026,Texas Christian,Red River,Southern Methodist,Red River,Away,2,2,0,Draw,1,Intra-Divisional,Red River
+M010,2026-09-20,2026,Oklahoma,Red River,Tulsa,Red River,Home,3,2,1,Win,3,Intra-Divisional,Red River
+M010,2026-09-20,2026,Tulsa,Red River,Oklahoma,Red River,Away,2,3,-1,Loss,0,Intra-Divisional,Red River
+M042,2026-09-20,2026,Abilene Christian,Red River II,Oklahoma State,Red River II,Away,3,0,3,Win,3,Intra-Divisional,Red River II
+M042,2026-09-20,2026,Oklahoma State,Red River II,Abilene Christian,Red River II,Home,0,3,-3,Loss,0,Intra-Divisional,Red River II
+M043,2026-09-20,2026,Baylor,Red River II,North Texas-B,Red River II,Home,2,0,2,Win,3,Intra-Divisional,Red River II
+M043,2026-09-20,2026,North Texas-B,Red River II,Baylor,Red River II,Away,0,2,-2,Loss,0,Intra-Divisional,Red River II
+M011,2026-09-26,2026,Texas Christian,Red River,Texas-Dallas,Red River,Home,2,1,1,Win,3,Intra-Divisional,Red River
+M011,2026-09-26,2026,Texas-Dallas,Red River,Texas Christian,Red River,Away,1,2,-1,Loss,0,Intra-Divisional,Red River
+M012,2026-09-26,2026,Oklahoma,Red River,Texas Tech,Red River,Home,4,2,2,Win,3,Intra-Divisional,Red River
+M012,2026-09-26,2026,Texas Tech,Red River,Oklahoma,Red River,Away,2,4,-2,Loss,0,Intra-Divisional,Red River
+M013,2026-09-26,2026,North Texas,Red River,Tulsa,Red River,Away,7,0,7,Win,3,Intra-Divisional,Red River
+M013,2026-09-26,2026,Tulsa,Red River,North Texas,Red River,Home,0,7,-7,Loss,0,Intra-Divisional,Red River
+M044,2026-09-26,2026,Abilene Christian,Red River II,Texas-Arlington,Red River II,Away,1,0,1,Win,3,Intra-Divisional,Red River II
+M044,2026-09-26,2026,Texas-Arlington,Red River II,Abilene Christian,Red River II,Home,0,1,-1,Loss,0,Intra-Divisional,Red River II
+M014,2026-09-27,2026,Arkansas,Red River,Southern Methodist,Red River,Home,2,0,2,Win,3,Intra-Divisional,Red River
+M014,2026-09-27,2026,Southern Methodist,Red River,Arkansas,Red River,Away,0,2,-2,Loss,0,Intra-Divisional,Red River
+M045,2026-09-27,2026,Baylor,Red River II,Oklahoma State,Red River II,Home,8,2,6,Win,3,Intra-Divisional,Red River II
+M045,2026-09-27,2026,Oklahoma State,Red River II,Baylor,Red River II,Away,2,8,-6,Loss,0,Intra-Divisional,Red River II
+M046,2026-09-27,2026,Central Oklahoma,Red River II,Texas Tech-B,Red River II,Home,0,0,0,Draw,1,Intra-Divisional,Red River II
+M046,2026-09-27,2026,Texas Tech-B,Red River II,Central Oklahoma,Red River II,Away,0,0,0,Draw,1,Intra-Divisional,Red River II
+M047,2026-09-27,2026,North Texas-B,Red River II,Tarleton State,Red River II,Home,1,2,-1,Loss,0,Intra-Divisional,Red River II
+M047,2026-09-27,2026,Tarleton State,Red River II,North Texas-B,Red River II,Away,2,1,1,Win,3,Intra-Divisional,Red River II
+M015,2026-10-03,2026,North Texas,Red River,Texas Tech,Red River,Away,5,0,5,Win,3,Intra-Divisional,Red River
+M015,2026-10-03,2026,Texas Tech,Red River,North Texas,Red River,Home,0,5,-5,Loss,0,Intra-Divisional,Red River
+M016,2026-10-03,2026,Oklahoma,Red River,Texas-Dallas,Red River,Home,2,1,1,Win,3,Intra-Divisional,Red River
+M016,2026-10-03,2026,Texas-Dallas,Red River,Oklahoma,Red River,Away,1,2,-1,Loss,0,Intra-Divisional,Red River
+M048,2026-10-03,2026,Abilene Christian,Red River II,Central Oklahoma,Red River II,Home,4,0,4,Win,3,Intra-Divisional,Red River II
+M048,2026-10-03,2026,Central Oklahoma,Red River II,Abilene Christian,Red River II,Away,0,4,-4,Loss,0,Intra-Divisional,Red River II
+M049,2026-10-03,2026,Oklahoma State,Red River II,Texas Tech-B,Red River II,Away,2,6,-4,Loss,0,Intra-Divisional,Red River II
+M049,2026-10-03,2026,Texas Tech-B,Red River II,Oklahoma State,Red River II,Home,6,2,4,Win,3,Intra-Divisional,Red River II
+M017,2026-10-04,2026,Southern Methodist,Red River,Tulsa,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M017,2026-10-04,2026,Tulsa,Red River,Southern Methodist,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M050,2026-10-04,2026,Central Oklahoma,Red River II,Tarleton State,Red River II,Away,0,4,-4,Loss,0,Intra-Divisional,Red River II
+M050,2026-10-04,2026,Tarleton State,Red River II,Central Oklahoma,Red River II,Home,4,0,4,Win,3,Intra-Divisional,Red River II
+M018,2026-10-10,2026,Texas Tech,Red River,Tulsa,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M018,2026-10-10,2026,Tulsa,Red River,Texas Tech,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M019,2026-10-10,2026,North Texas,Red River,Texas-Dallas,Red River,Away,6,0,6,Win,3,Intra-Divisional,Red River
+M019,2026-10-10,2026,Texas-Dallas,Red River,North Texas,Red River,Home,0,6,-6,Loss,0,Intra-Divisional,Red River
+M051,2026-10-10,2026,Abilene Christian,Red River II,Texas Tech-B,Red River II,Home,1,1,0,Draw,1,Intra-Divisional,Red River II
+M051,2026-10-10,2026,Texas Tech-B,Red River II,Abilene Christian,Red River II,Away,1,1,0,Draw,1,Intra-Divisional,Red River II
+M020,2026-10-11,2026,Arkansas,Red River,Baylor,Red River II,Home,3,0,3,Win,3,Cross-Divisional,Red River
+M020,2026-10-11,2026,Baylor,Red River II,Arkansas,Red River,Away,0,3,-3,Loss,0,Cross-Divisional,Red River
+M052,2026-10-11,2026,North Texas-B,Red River II,Texas-Arlington,Red River II,Home,0,1,-1,Loss,0,Intra-Divisional,Red River II
+M052,2026-10-11,2026,Texas-Arlington,Red River II,North Texas-B,Red River II,Away,1,0,1,Win,3,Intra-Divisional,Red River II
+M053,2026-10-11,2026,Oklahoma State,Red River II,Tarleton State,Red River II,Home,2,1,1,Win,3,Intra-Divisional,Red River II
+M053,2026-10-11,2026,Tarleton State,Red River II,Oklahoma State,Red River II,Away,1,2,-1,Loss,0,Intra-Divisional,Red River II
+M021,2026-10-16,2026,North Texas,Red River,Texas Christian,Red River,Home,5,0,5,Win,3,Intra-Divisional,Red River
+M021,2026-10-16,2026,Texas Christian,Red River,North Texas,Red River,Away,0,5,-5,Loss,0,Intra-Divisional,Red River
+M054,2026-10-17,2026,North Texas-B,Red River II,Oklahoma State,Red River II,Home,3,2,1,Win,3,Intra-Divisional,Red River II
+M054,2026-10-17,2026,Oklahoma State,Red River II,North Texas-B,Red River II,Away,2,3,-1,Loss,0,Intra-Divisional,Red River II
+M022,2026-10-18,2026,Arkansas,Red River,Texas Tech,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M022,2026-10-18,2026,Texas Tech,Red River,Arkansas,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M023,2026-10-18,2026,Oklahoma,Red River,Texas Christian,Red River,Away,2,0,2,Win,3,Intra-Divisional,Red River
+M023,2026-10-18,2026,Texas Christian,Red River,Oklahoma,Red River,Home,0,2,-2,Loss,0,Intra-Divisional,Red River
+M024,2026-10-18,2026,Southern Methodist,Red River,Texas-Dallas,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M024,2026-10-18,2026,Texas-Dallas,Red River,Southern Methodist,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M055,2026-10-18,2026,Baylor,Red River II,Texas Tech-B,Red River II,Home,3,0,3,Win,3,Intra-Divisional,Red River II
+M055,2026-10-18,2026,Texas Tech-B,Red River II,Baylor,Red River II,Away,0,3,-3,Loss,0,Intra-Divisional,Red River II
+M056,2026-10-18,2026,Central Oklahoma,Red River II,Texas-Arlington,Red River II,Away,0,3,-3,Loss,0,Intra-Divisional,Red River II
+M056,2026-10-18,2026,Texas-Arlington,Red River II,Central Oklahoma,Red River II,Home,3,0,3,Win,3,Intra-Divisional,Red River II
+M057,2026-10-18,2026,Abilene Christian,Red River II,Tarleton State,Red River II,Away,1,3,-2,Loss,0,Intra-Divisional,Red River II
+M057,2026-10-18,2026,Tarleton State,Red River II,Abilene Christian,Red River II,Home,3,1,2,Win,3,Intra-Divisional,Red River II
+M025,2026-10-23,2026,Arkansas,Red River,Texas Christian,Red River,Away,5,1,4,Win,3,Intra-Divisional,Red River
+M025,2026-10-23,2026,Texas Christian,Red River,Arkansas,Red River,Home,1,5,-4,Loss,0,Intra-Divisional,Red River
+M026,2026-10-24,2026,North Texas,Red River,Oklahoma,Red River,Home,1,1,0,Draw,1,Intra-Divisional,Red River
+M026,2026-10-24,2026,Oklahoma,Red River,North Texas,Red River,Away,1,1,0,Draw,1,Intra-Divisional,Red River
+M027,2026-10-24,2026,Arkansas,Red River,Texas-Dallas,Red River,Away,5,1,4,Win,3,Intra-Divisional,Red River
+M027,2026-10-24,2026,Texas-Dallas,Red River,Arkansas,Red River,Home,1,5,-4,Loss,0,Intra-Divisional,Red River
+M028,2026-10-25,2026,Southern Methodist,Red River,Texas Tech,Red River,Home,4,4,0,Draw,1,Intra-Divisional,Red River
+M028,2026-10-25,2026,Texas Tech,Red River,Southern Methodist,Red River,Away,4,4,0,Draw,1,Intra-Divisional,Red River
+M029,2026-10-25,2026,Texas Christian,Red River,Tulsa,Red River,Away,0,3,-3,Loss,0,Intra-Divisional,Red River
+M029,2026-10-25,2026,Tulsa,Red River,Texas Christian,Red River,Home,3,0,3,Win,3,Intra-Divisional,Red River
+M059,2026-10-25,2026,Central Oklahoma,Red River II,North Texas-B,Red River II,Home,3,3,0,Draw,1,Intra-Divisional,Red River II
+M059,2026-10-25,2026,North Texas-B,Red River II,Central Oklahoma,Red River II,Away,3,3,0,Draw,1,Intra-Divisional,Red River II
+M060,2026-10-25,2026,Tarleton State,Red River II,Texas Tech-B,Red River II,Away,1,4,-3,Loss,0,Intra-Divisional,Red River II
+M060,2026-10-25,2026,Texas Tech-B,Red River II,Tarleton State,Red River II,Home,4,1,3,Win,3,Intra-Divisional,Red River II
+M061,2026-10-25,2026,Oklahoma State,Red River II,Texas-Arlington,Red River II,Home,2,1,1,Win,3,Intra-Divisional,Red River II
+M061,2026-10-25,2026,Texas-Arlington,Red River II,Oklahoma State,Red River II,Away,1,2,-1,Loss,0,Intra-Divisional,Red River II
+M030,2026-11-07,2026,Abilene Christian,Red River II,Texas Tech,Red River,Home,3,4,-1,Loss,0,Cross-Divisional,Red River II
+M030,2026-11-07,2026,Texas Tech,Red River,Abilene Christian,Red River II,Away,4,3,1,Win,3,Cross-Divisional,Red River II
+M031,2026-11-07,2026,North Texas-B,Red River II,Texas Christian,Red River,Away,0,7,-7,Loss,0,Cross-Divisional,Red River
+M031,2026-11-07,2026,Texas Christian,Red River,North Texas-B,Red River II,Home,7,0,7,Win,3,Cross-Divisional,Red River
+M032,2026-11-07,2026,North Texas,Red River,Texas Tech-B,Red River II,Home,12,2,10,Win,3,Cross-Divisional,Red River
+M032,2026-11-07,2026,Texas Tech-B,Red River II,North Texas,Red River,Away,2,12,-10,Loss,0,Cross-Divisional,Red River
+M033,2026-11-07,2026,Texas-Arlington,Red River II,Texas-Dallas,Red River,Home,2,3,-1,Loss,0,Cross-Divisional,Red River II
+M033,2026-11-07,2026,Texas-Dallas,Red River,Texas-Arlington,Red River II,Away,3,2,1,Win,3,Cross-Divisional,Red River II
+M034,2026-11-07,2026,Oklahoma,Red River,Oklahoma State,Red River II,Away,7,2,5,Win,3,Cross-Divisional,Red River II
+M034,2026-11-07,2026,Oklahoma State,Red River II,Oklahoma,Red River,Home,2,7,-5,Loss,0,Cross-Divisional,Red River II
+M035,2026-11-08,2026,Southern Methodist,Red River,Tarleton State,Red River II,Away,2,0,2,Win,3,Cross-Divisional,Red River II
+M035,2026-11-08,2026,Tarleton State,Red River II,Southern Methodist,Red River,Home,0,2,-2,Loss,0,Cross-Divisional,Red River II
+M036,2026-11-08,2026,Central Oklahoma,Red River II,Tulsa,Red River,Away,2,3,-1,Loss,0,Cross-Divisional,Red River
+M036,2026-11-08,2026,Tulsa,Red River,Central Oklahoma,Red River II,Home,3,2,1,Win,3,Cross-Divisional,Red River
+M062,2026-11-08,2026,Baylor,Red River II,Texas-Arlington,Red River II,Away,1,0,1,Win,3,Intra-Divisional,Red River II
+M062,2026-11-08,2026,Texas-Arlington,Red River II,Baylor,Red River II,Home,0,1,-1,Loss,0,Intra-Divisional,Red River II
+M063,2026-11-14,2026,Baylor,Red River II,Central Oklahoma,Red River II,Away,3,0,3,Win,3,Intra-Divisional,Red River II
+M063,2026-11-14,2026,Central Oklahoma,Red River II,Baylor,Red River II,Home,0,3,-3,Loss,0,Intra-Divisional,Red River II
+M064,2026-11-22,2026,Abilene Christian,Red River II,North Texas-B,Red River II,Away,5,0,5,Win,3,Intra-Divisional,Red River II
+M064,2026-11-22,2026,North Texas-B,Red River II,Abilene Christian,Red River II,Home,0,5,-5,Loss,0,Intra-Divisional,Red River II
